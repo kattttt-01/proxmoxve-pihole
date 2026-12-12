@@ -3,7 +3,7 @@
 
 This document describes how the system is designed, why each decision was made, and what happens when parts of it fail.
 
-> Placeholders marked **TODO** will be replaced with the real values of the setup.
+> Placeholders marked **TODO** must be replaced with the real values of your setup.
 
 ## Table of Contents
 
@@ -38,7 +38,7 @@ flowchart TB
         R[Router<br/>DHCP + gateway<br/>192.168.X.1]
 
         subgraph HOST["Lenovo ThinkPad X270 (VirtualBox)"]
-            PVE[Proxmox VE (VM)<br/>192.168.X.Y]
+            PVE["Proxmox VE (VM)<br/>192.168.X.Y"]
             PH[LXC: Pi-hole<br/>192.168.X.Z]
             PVE --- PH
         end
@@ -59,7 +59,6 @@ flowchart TB
     R --> NET
 ```
 
-Replace the placeholders with your real addressing, and export a final version to `img/network-diagram.png` if you want a static image as well.
 
 ## Virtualization Stack
 
@@ -170,6 +169,11 @@ flowchart LR
 - Both Pi-holes are handed out by the router, so blocking continues when the Proxmox host is off.
 - Blocklists, allowlists, and settings are kept in sync with Nebula-sync.
 - Unbound as a local recursive resolver on both instances.
+- Monitoring of both instances with Grafana.
+
+---
+
+Previous: [README](../README.md) | Next: [02 - Proxmox installation](02-proxmox-installation.md)
 - Monitoring of both instances with Grafana.
 
 ---
