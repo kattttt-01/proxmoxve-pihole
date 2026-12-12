@@ -2,8 +2,6 @@
 
 Pi-hole deployed in an LXC container on Proxmox VE (with nested virtualization), with a fallback DNS configured on the router so the network keeps resolving names when the host machine is powered off.
 
-> Homelab project to learn and document how to set up and operate a DNS server with ad blocking. Coming soon: a second Pi-hole on a Raspberry Pi, with synchronization between both.
----
 
 ## Table of Contents
 
