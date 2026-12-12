@@ -41,8 +41,8 @@ flowchart LR
 | Component | Details |
 |---|---|
 | Host machine | TODO (machine, CPU, RAM) |
-| Hypervisor | Proxmox VE TODO (version) |
-| Nested virtualization | TODO (explain the scenario: is Proxmox running inside another VM?) |
+| Hypervisor | Proxmox VE |
+| Nested virtualization | Proxmox VE is running in VirtualBox |
 | Pi-hole container | LXC, Debian TODO, 1 vCPU, 512 MB RAM, TODO GB disk |
 | Pi-hole IP | `192.168.X.X` (static / DHCP reservation) |
 | Secondary DNS | TODO (e.g. 1.1.1.1) |
